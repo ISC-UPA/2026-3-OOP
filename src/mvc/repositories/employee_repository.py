@@ -127,14 +127,16 @@ def main() -> None:
         employee = repository.show(9)            
         print(employee)
 
-        '''
         print()
         lista = repository.list_all()
-        print(" ID  Last_Name    first_name     Fecha_Nac    Fecha_Contratacion")
+        print("Listado de Empleados")
+        print(" ID last_name    first_name  Fecha_Nac Fecha_Contratacion")
         for emp in lista:
-            print(f"{emp.employeeID:>3} {emp.last_name:<20}")
-        ''' 
-        
+            print(
+                f"{emp.employeeID:>3} {emp.last_name:<12} {emp.first_name:<10}  "
+                f"{emp.birth_date}  {emp.hire_date.strftime('%d-%m-%Y')}"
+            )
+
         print()
         df = repository.pdContratados(25)
         print(df)

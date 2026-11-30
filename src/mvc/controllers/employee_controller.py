@@ -21,9 +21,7 @@ from src.mvc.controllers.base_controller import BaseController
 #class EmployeeController:
 class EmployeeController(BaseController):
     def __init__(self, repository: EmployeeRepository, view: EmployeeView) -> None:
-        #super().__init__(repository, view)
-        self.repository = repository
-        self.view = view
+        super().__init__(repository, view)
         #'''
         self.actions = {
             "1": self.insert,

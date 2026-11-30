@@ -30,7 +30,7 @@ class Employee:
         
 
 def main():
-    employee = Employee(20, "Lopez", "Jenifer", date.fromisoformat("2000-01-02"), date.fromisoformat("1990-11-12"))
+    employee = Employee(20, "Lopez", "Jenifer", date.fromisoformat("2000-01-02"), date.fromisoformat("2020-11-12"))
     print(employee)
     print(employee.birth_date)
 
